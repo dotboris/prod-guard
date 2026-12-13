@@ -291,9 +291,6 @@ importers:
       '@tsconfig/recommended':
         specifier: ^1.0.14
         version: 1.0.14
-      '@types/eslint-config-prettier':
-        specifier: ^6.11.3
-        version: 6.11.3
       '@types/lodash-es':
         specifier: ^4.17.12
         version: 4.17.12
@@ -345,9 +342,6 @@ importers:
       lint-staged:
         specifier: ^17.6.3
         version: 17.6.3
-      lodash:
-        specifier: ^4.18.1
-        version: 4.18.1
       npm-run-all2:
         specifier: ^9.1.0
         version: 9.1.0
@@ -2937,9 +2931,6 @@ packages:
 
   '@types/doctrine@0.0.9':
     resolution: {integrity: sha512-eOIHzCUSH7SMfonMG1LsC2f8vxBFtho6NGBznK41R84YzPuvSBzrhEps33IsQiOW9+VL6NQ9DbjQJznk/S4uRA==}
-
-  '@types/eslint-config-prettier@6.11.3':
-    resolution: {integrity: sha512-3wXCiM8croUnhg9LdtZUJQwNcQYGWxxdOWDjPe1ykCqJFPVpzAKfs/2dgSoCtAvdPeaponcWPI7mPcGGp9dkKQ==}
 
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
@@ -8814,8 +8805,6 @@ snapshots:
   '@types/deep-eql@4.0.2': {}
 
   '@types/doctrine@0.0.9': {}
-
-  '@types/eslint-config-prettier@6.11.3': {}
 
   '@types/esrecurse@4.3.1': {}
 
