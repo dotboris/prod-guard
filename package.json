@@ -75,7 +75,7 @@
     "web-ext": "^10.10.0",
     "webpack": "^5.114.4",
     "webpack-clean-plugin": "^0.2.3",
-    "webpack-cli": "^7.3.4"
+    "webpack-cli": "^8.0.0"
   },
   "dependencies": {
     "@fontsource-variable/roboto-mono": "^5.3.1",
